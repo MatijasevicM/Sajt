@@ -1,0 +1,2 @@
+[2026-06-04 13:30:12] [upgrader::post_upgrade] Running post-upgrade tasks.
+[2026-06-04 13:30:12] [cloudflare::update_cache_rule_if_diff] Cloudflare API is not enabled or cache rule is not set. Enabled:  Rule set: 
